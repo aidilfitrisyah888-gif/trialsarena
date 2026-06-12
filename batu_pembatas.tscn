@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://dsfk5w2uv4jwn"]
+
+[ext_resource type="Script" uid="uid://b0ix1h7qvrpp7" path="res://batu_pembatas.gd" id="1_aje2w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1po4a"]
+size = Vector2(20, 134)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgd5x"]
+size = Vector2(20, 134)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x2bp6"]
+size = Vector2(13.75, 416)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x46nc"]
+size = Vector2(15.5, 423)
+
+[node name="BatuPembatas" type="StaticBody2D"]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_aje2w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 57)
+shape = SubResource("RectangleShape2D_1po4a")
+
+[node name="AreaDukungan" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDukungan"]
+position = Vector2(23, 57)
+shape = SubResource("RectangleShape2D_lgd5x")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="AreaDukungan"]
+position = Vector2(1155, -84)
+shape = SubResource("RectangleShape2D_x2bp6")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(1148, -86)
+shape = SubResource("RectangleShape2D_x46nc")

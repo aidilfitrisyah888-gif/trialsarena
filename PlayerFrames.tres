@@ -1,0 +1,219 @@
+[gd_resource type="SpriteFrames" load_steps=29 format=3 uid="uid://n35cutkbpwen"]
+
+[ext_resource type="Texture2D" uid="uid://bk55ha8milbe5" path="res://Character/Jajadian/Jajadian-1.png.png" id="1_dnjqm"]
+[ext_resource type="Texture2D" uid="uid://b241wu0lmhtds" path="res://Character/Jajadian/Jajadian-2.png.png" id="2_xgyej"]
+[ext_resource type="Texture2D" uid="uid://bsgskshis1xol" path="res://Character/Jajadian/Jajadian-3.png.png" id="3_cnrv4"]
+[ext_resource type="Texture2D" uid="uid://c7vuid8ylmec4" path="res://Character/Dagon/Dagon/Jalan1.png" id="4_6qios"]
+[ext_resource type="Texture2D" uid="uid://c5jumivm00pxi" path="res://Character/Dagon/Dagon/Jalan2.png" id="5_vn8f6"]
+[ext_resource type="Texture2D" uid="uid://cky206bcwvxuc" path="res://Character/Dagon/Dagon/Jalan3.png" id="6_trylv"]
+[ext_resource type="Texture2D" uid="uid://r3skofflxsyt" path="res://Character/Jajadian/Jump.png" id="7_d8qia"]
+[ext_resource type="Texture2D" uid="uid://cy3xtyc2cqgeu" path="res://Character/Dagon/Dagon/Jalan4.png" id="7_yajj1"]
+[ext_resource type="Texture2D" uid="uid://j8klnpkmo2s2" path="res://Character/Dagon/Dagon/Jump.png" id="8_0wnud"]
+[ext_resource type="Texture2D" uid="uid://b6f37qrx8xl3s" path="res://Character/Daki/Jalan1.png" id="8_d8qia"]
+[ext_resource type="Texture2D" uid="uid://bf0ufwvkajv1g" path="res://Character/Daki/Jalan2.png" id="9_0wnud"]
+[ext_resource type="Texture2D" uid="uid://ddjxedfxb41jm" path="res://Character/Daki/Loncat.png" id="9_o3sef"]
+[ext_resource type="Texture2D" uid="uid://cvfvnej4a2rs4" path="res://Character/Daki/Jalan3.png" id="10_o3sef"]
+[ext_resource type="Texture2D" uid="uid://bwvoryyqf31vc" path="res://Character/Pei/Jump.png" id="10_s5sqv"]
+[ext_resource type="Texture2D" uid="uid://dm1eep5qxi1ic" path="res://Character/Robert/Loncat.png" id="11_1dui1"]
+[ext_resource type="Texture2D" uid="uid://bdmws1t1jpomv" path="res://Character/Pei/Character utama (1).png" id="11_s5sqv"]
+[ext_resource type="Texture2D" uid="uid://26yya7c46kge" path="res://Character/Ronipostor/Jump.png" id="12_0aer7"]
+[ext_resource type="Texture2D" uid="uid://bnbtj7veon462" path="res://Character/Pei/Character utama (2).png" id="12_1dui1"]
+[ext_resource type="Texture2D" uid="uid://basi6r74wirm1" path="res://Character/Pei/Character utama (3).png" id="13_0aer7"]
+[ext_resource type="Texture2D" uid="uid://1vbwdjulct2w" path="res://Character/Pei/Character utama (4).png" id="14_novcw"]
+[ext_resource type="Texture2D" uid="uid://ws6wgpcewyec" path="res://Character/Robert/Jalan1.png" id="15_yrt2t"]
+[ext_resource type="Texture2D" uid="uid://btphso3rxy8ne" path="res://Character/Robert/Jalan2.png" id="16_a3tnr"]
+[ext_resource type="Texture2D" uid="uid://cts688j5gq17h" path="res://Character/Robert/Jalan3.png" id="17_vwcox"]
+[ext_resource type="Texture2D" uid="uid://bvi6y4htjhuck" path="res://Character/Robert/Jalan4.png" id="18_q5iwk"]
+[ext_resource type="Texture2D" uid="uid://c6ab1udh2y7dr" path="res://Character/Ronipostor/New Piskel-1.png (2).png" id="19_f0h3f"]
+[ext_resource type="Texture2D" uid="uid://b5vgss8urqpov" path="res://Character/Ronipostor/New Piskel-2.png (2).png" id="20_8bkh3"]
+[ext_resource type="Texture2D" uid="uid://duc2c4mbe3foh" path="res://Character/Ronipostor/New Piskel-3.png (2).png" id="21_hekfc"]
+[ext_resource type="Texture2D" uid="uid://8jjbr4bxtec6" path="res://Character/Ronipostor/New Piskel-4.png (2).png" id="22_41fuh"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dnjqm")
+}],
+"loop": true,
+"name": &"idle_Baron",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6qios")
+}],
+"loop": true,
+"name": &"idle_Dagon",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_d8qia")
+}],
+"loop": true,
+"name": &"idle_Daki",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_s5sqv")
+}],
+"loop": true,
+"name": &"idle_Rabbot",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_yrt2t")
+}],
+"loop": true,
+"name": &"idle_Robert",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_f0h3f")
+}],
+"loop": true,
+"name": &"idle_Ronipostor",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_d8qia")
+}],
+"loop": true,
+"name": &"jump_Baron",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_0wnud")
+}],
+"loop": true,
+"name": &"jump_Dagon",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_o3sef")
+}],
+"loop": true,
+"name": &"jump_Daki",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_s5sqv")
+}],
+"loop": true,
+"name": &"jump_Rabbot",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_1dui1")
+}],
+"loop": true,
+"name": &"jump_Robert",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_0aer7")
+}],
+"loop": true,
+"name": &"jump_Ronipostor",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dnjqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xgyej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cnrv4")
+}],
+"loop": true,
+"name": &"walk_Baron",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6qios")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vn8f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_trylv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yajj1")
+}],
+"loop": true,
+"name": &"walk_Dagon",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_0wnud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_o3sef")
+}],
+"loop": true,
+"name": &"walk_Daki",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_s5sqv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1dui1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0aer7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_novcw")
+}],
+"loop": true,
+"name": &"walk_Rabbot",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_yrt2t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_a3tnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_vwcox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_q5iwk")
+}],
+"loop": true,
+"name": &"walk_Robert",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_8bkh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_hekfc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_41fuh")
+}],
+"loop": true,
+"name": &"walk_Ronipostor",
+"speed": 5.0
+}]

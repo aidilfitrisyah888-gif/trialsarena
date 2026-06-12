@@ -1,0 +1,138 @@
+[gd_scene load_steps=8 format=3 uid="uid://mnbgox5ogk2v"]
+
+[ext_resource type="Script" uid="uid://bhokwrukut36g" path="res://cutscene_player.gd" id="1_qmnsy"]
+[ext_resource type="VideoStream" uid="uid://c204jlgrt18n6" path="res://cutscene/story_cutscene.ogv" id="2_lgeus"]
+[ext_resource type="FontFile" uid="uid://cqq0f5j01djmu" path="res://font/polarized/polarized bd.otf" id="3_lgeus"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lgeus"]
+
+[sub_resource type="Animation" id="Animation_lgeus"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BlackOverlay:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VideoStreamPlayer/BtnSkip:theme_override_styles/normal:bg_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.6, 0.6, 0.6, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VideoStreamPlayer/BtnSkip:theme_override_colors/font_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.88, 0.88, 0.88, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qmnsy"]
+resource_name = "start_cutscene"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BlackOverlay:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.16924527, 0.1692453, 0.16924527, 1), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VideoStreamPlayer/BtnSkip:theme_override_styles/normal:bg_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.9666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.6, 0.6, 0.6, 0), Color(0.16565639, 0.16565642, 0.1656563, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VideoStreamPlayer/BtnSkip:theme_override_colors/font_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.88, 0.88, 0.88, 0), Color(0.88, 0.88, 0.88, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yhdln"]
+_data = {
+&"RESET": SubResource("Animation_lgeus"),
+&"start_cutscene": SubResource("Animation_qmnsy")
+}
+
+[node name="CutscenePlayer" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qmnsy")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+stream = ExtResource("2_lgeus")
+expand = true
+bus = &"Music"
+
+[node name="BtnSkip" type="Button" parent="VideoStreamPlayer"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 259.0
+offset_top = 551.0
+offset_right = 913.0
+offset_bottom = 636.0
+theme_override_colors/font_color = Color(0.88, 0.88, 0.88, 0)
+theme_override_fonts/font = ExtResource("3_lgeus")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lgeus")
+text = "LEWATI"
+
+[node name="BlackOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_yhdln")
+}
+
+[connection signal="pressed" from="VideoStreamPlayer/BtnSkip" to="." method="_on_btn_skip_pressed"]

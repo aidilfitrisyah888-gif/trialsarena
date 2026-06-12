@@ -1,0 +1,317 @@
+[gd_scene load_steps=10 format=3 uid="uid://bightwf3biiqu"]
+
+[ext_resource type="Script" uid="uid://bj11js22jin62" path="res://pause_menu.gd" id="1_q2yj1"]
+[ext_resource type="Texture2D" uid="uid://daap343611u27" path="res://Map/intro/icon lobby/sound.ic.jpeg" id="2_a32ks"]
+[ext_resource type="FontFile" uid="uid://djmuwpop2irau" path="res://font/pixel_3/pixel.ttf" id="3_g7dbl"]
+[ext_resource type="Texture2D" uid="uid://dtlhjqnk6e486" path="res://Map/intro/icon lobby/bahasa.ic.jpg" id="4_lv42l"]
+[ext_resource type="FontFile" uid="uid://b6xmdmueafklq" path="res://font/Symtext.ttf" id="5_ub45p"]
+[ext_resource type="FontFile" uid="uid://cmo6dn7vv2t01" path="res://font/pixelmax/Pixelmax-Regular.otf" id="6_42xcf"]
+[ext_resource type="Texture2D" uid="uid://cg6t732cmuwfy" path="res://Map/intro/icon lobby/play-pause/pause.png" id="7_1meuf"]
+[ext_resource type="Texture2D" uid="uid://cbeh823fhv3or" path="res://Map/intro/icon lobby/play-pause/play.png" id="8_0q2ao"]
+[ext_resource type="Texture2D" uid="uid://gfutpoj3rpsk" path="res://Map/intro/icon lobby/beranda.ic.jpeg" id="9_oasv2"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_q2yj1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Control" type="Control" parent="PanelContainer"]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/Control"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -292.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="Control" type="Control" parent="PanelContainer/Control/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BtnSound" type="TextureButton" parent="PanelContainer/Control/VBoxContainer/Control"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 60)
+layout_mode = 0
+offset_left = 57.0
+offset_top = -39.0
+offset_right = 127.0
+offset_bottom = 21.0
+size_flags_horizontal = 4
+texture_normal = ExtResource("2_a32ks")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="JudulSound" type="Label" parent="PanelContainer/Control/VBoxContainer/Control/BtnSound"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 101.0
+offset_top = 8.0
+offset_right = 151.0
+offset_bottom = 53.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_g7dbl")
+theme_override_font_sizes/font_size = 20
+text = "SOUND	"
+
+[node name="Control2" type="Control" parent="PanelContainer/Control/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BtnBahasa" type="TextureButton" parent="PanelContainer/Control/VBoxContainer/Control2"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 60)
+layout_mode = 0
+offset_left = 58.0
+offset_right = 128.0
+offset_bottom = 60.0
+size_flags_horizontal = 4
+texture_normal = ExtResource("4_lv42l")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="JudulBahasa" type="Label" parent="PanelContainer/Control/VBoxContainer/Control2/BtnBahasa"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 102.0
+offset_top = 12.0
+offset_right = 192.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_g7dbl")
+theme_override_font_sizes/font_size = 20
+text = "LANGUAGE"
+
+[node name="Control3" type="Control" parent="PanelContainer/Control/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SoundContent" type="VBoxContainer" parent="PanelContainer/Control/VBoxContainer/Control3"]
+visible = false
+layout_mode = 0
+offset_left = 286.0
+offset_top = -158.0
+offset_right = 715.0
+offset_bottom = -94.0
+size_flags_horizontal = 0
+theme_override_constants/separation = 4
+
+[node name="HBoxM" type="HBoxContainer" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent"]
+layout_mode = 2
+theme_override_constants/separation = 200
+
+[node name="Label" type="Label" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxM"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("5_ub45p")
+theme_override_font_sizes/font_size = 20
+text = "SOUND BACKGROUND"
+
+[node name="Control" type="Control" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxM"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SliderMusic" type="HSlider" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxM/Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = -112.0
+offset_top = 8.0
+offset_right = 418.0
+offset_bottom = 29.0
+value = 100.0
+
+[node name="HBoxE" type="HBoxContainer" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent"]
+layout_mode = 2
+theme_override_constants/separation = 200
+
+[node name="Label" type="Label" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxE"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("5_ub45p")
+theme_override_font_sizes/font_size = 20
+text = "SOUND EFEK"
+
+[node name="Control" type="Control" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxE"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SliderSFX" type="HSlider" parent="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxE/Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = -112.0
+offset_right = 418.0
+offset_bottom = 19.0
+value = 100.0
+
+[node name="Control4" type="Control" parent="PanelContainer/Control/VBoxContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BahasaContent" type="VBoxContainer" parent="PanelContainer/Control/VBoxContainer/Control4"]
+visible = false
+layout_mode = 0
+offset_top = -54.0
+offset_right = 1152.0
+offset_bottom = 30.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BtnIndo" type="Button" parent="PanelContainer/Control/VBoxContainer/Control4/BahasaContent"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_ub45p")
+text = "INDONESIA"
+
+[node name="BtnEnglish" type="Button" parent="PanelContainer/Control/VBoxContainer/Control4/BahasaContent"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_ub45p")
+text = "ENGLISH"
+
+[node name="Control2" type="Control" parent="PanelContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="PanelContainer/Control2"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 355.0
+offset_top = 43.0
+offset_right = 796.0
+offset_bottom = 106.0
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(1, 0.56666666, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("6_42xcf")
+theme_override_font_sizes/font_size = 55
+text = "PAUSE MENU"
+horizontal_alignment = 1
+
+[node name="Control3" type="Control" parent="PanelContainer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ResumeBtn" type="TextureButton" parent="PanelContainer/Control3"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 100)
+layout_mode = 0
+offset_left = 62.0
+offset_top = 102.0
+offset_right = 132.0
+offset_bottom = 202.0
+size_flags_horizontal = 0
+texture_normal = ExtResource("7_1meuf")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/Control3/ResumeBtn"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 98.0
+offset_top = 24.0
+offset_right = 404.0
+offset_bottom = 60.0
+theme_override_fonts/font = ExtResource("3_g7dbl")
+theme_override_font_sizes/font_size = 20
+text = "LANJUTKAN PERMAINAN"
+
+[node name="Control4" type="Control" parent="PanelContainer"]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+
+[node name="RestartBtn" type="TextureButton" parent="PanelContainer/Control4"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 194.0
+offset_right = 130.0
+offset_bottom = 264.0
+size_flags_horizontal = 4
+texture_normal = ExtResource("8_0q2ao")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/Control4/RestartBtn"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 100.0
+offset_top = 14.0
+offset_right = 372.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("3_g7dbl")
+theme_override_font_sizes/font_size = 20
+text = "RESTART ULANG LEVEL"
+
+[node name="Control5" type="Control" parent="PanelContainer"]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MenuBtn" type="TextureButton" parent="PanelContainer/Control5"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 60)
+layout_mode = 0
+offset_left = 57.0
+offset_top = 278.0
+offset_right = 127.0
+offset_bottom = 338.0
+texture_normal = ExtResource("9_oasv2")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="PanelContainer/Control5/MenuBtn"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 102.0
+offset_top = 9.0
+offset_right = 322.0
+offset_bottom = 45.0
+theme_override_fonts/font = ExtResource("3_g7dbl")
+theme_override_font_sizes/font_size = 20
+text = "KEMBALI KE MENU"
+
+[connection signal="pressed" from="PanelContainer/Control/VBoxContainer/Control/BtnSound" to="." method="_on_btn_sound_pressed"]
+[connection signal="pressed" from="PanelContainer/Control/VBoxContainer/Control2/BtnBahasa" to="." method="_on_btn_bahasa_pressed"]
+[connection signal="value_changed" from="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxM/Control/SliderMusic" to="." method="_on_slider_music_value_changed"]
+[connection signal="value_changed" from="PanelContainer/Control/VBoxContainer/Control3/SoundContent/HBoxE/Control/SliderSFX" to="." method="_on_slider_sfx_value_changed"]
+[connection signal="pressed" from="PanelContainer/Control/VBoxContainer/Control4/BahasaContent/BtnIndo" to="." method="_on_btn_indo_pressed"]
+[connection signal="pressed" from="PanelContainer/Control/VBoxContainer/Control4/BahasaContent/BtnEnglish" to="." method="_on_btn_english_pressed"]
+[connection signal="pressed" from="PanelContainer/Control3/ResumeBtn" to="." method="_on_resume_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/Control4/RestartBtn" to="." method="_on_restart_btn_pressed"]
+[connection signal="pressed" from="PanelContainer/Control5/MenuBtn" to="." method="_on_menu_btn_pressed"]

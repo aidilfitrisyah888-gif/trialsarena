@@ -1,0 +1,18 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bgdx4mpbkqhmu"
+valid=false
+
+[deps]
+
+source_file="res://Sound/Sound effect/caracter kena duri/( Sound effect ) knife hit body #soundcloud #soundeffect #soundeffects #sound #soundtrack #sounds.mp3"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

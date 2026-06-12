@@ -1,0 +1,79 @@
+[gd_scene load_steps=13 format=3 uid="uid://d3une2wrc3qss"]
+
+[ext_resource type="Script" uid="uid://be6v42t8urlo" path="res://trap_ledakan.gd" id="1_23pst"]
+[ext_resource type="Texture2D" uid="uid://dl7hucnaj08e6" path="res://Map/trap/Duri/animasi trap duri/animasi trap duri-4.png" id="2_23pst"]
+[ext_resource type="Texture2D" uid="uid://bhp6egsvdtml8" path="res://Map/trap/Ranjau/Ranjau-3.png.png" id="3_vne2y"]
+[ext_resource type="Texture2D" uid="uid://c7vh2xe8p1g84" path="res://Map/trap/Ranjau/Ranjau-4.png.png" id="4_1o15g"]
+[ext_resource type="Texture2D" uid="uid://brpd4gv6crg8c" path="res://Map/trap/Ranjau/Ranjau-5.png.png" id="5_fa188"]
+[ext_resource type="Texture2D" uid="uid://ds5xryq7mddur" path="res://Map/trap/Ranjau/Ranjau-6.png.png" id="6_2tvy4"]
+[ext_resource type="Texture2D" uid="uid://jrk8bum7pwcd" path="res://Map/trap/Ranjau/Ranjau-7.png.png" id="7_uscxq"]
+[ext_resource type="Texture2D" uid="uid://b4w634x51pyx7" path="res://Map/trap/Ranjau/Ranjau-8.png.png" id="8_ueo4v"]
+[ext_resource type="Texture2D" uid="uid://o2yjqj8dru5n" path="res://Map/trap/Ranjau/ledakan.png" id="9_sfql1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_plevy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_23pst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_vne2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1o15g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fa188")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2tvy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_uscxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ueo4v")
+}],
+"loop": false,
+"name": &"bakar",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_sfql1")
+}],
+"loop": false,
+"name": &"meledak",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_63vi5"]
+size = Vector2(31.984375, 108.3418)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hex5w"]
+radius = 30.0
+
+[node name="TrapLedakan" type="Area2D"]
+z_index = 10
+texture_filter = 1
+script = ExtResource("1_23pst")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(5196, 7237.9995)
+scale = Vector2(0.045226987, 0.051147677)
+sprite_frames = SubResource("SpriteFrames_plevy")
+animation = &"bakar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(5136.992, 7221.171)
+shape = SubResource("RectangleShape2D_63vi5")
+
+[node name="AreaMati" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaMati"]
+position = Vector2(5194, 7237)
+shape = SubResource("CircleShape2D_hex5w")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_entered" from="AreaMati" to="." method="_on_area_mati_body_entered"]

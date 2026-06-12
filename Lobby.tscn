@@ -1,0 +1,737 @@
+[gd_scene load_steps=35 format=3 uid="uid://cjt6l65my6s7v"]
+
+[ext_resource type="Script" uid="uid://cmc7crign6tl7" path="res://lobby.gd" id="1_6juw2"]
+[ext_resource type="Texture2D" uid="uid://bdmws1t1jpomv" path="res://Character/Pei/Character utama (1).png" id="2_0y700"]
+[ext_resource type="FontFile" uid="uid://cmo6dn7vv2t01" path="res://font/pixelmax/Pixelmax-Regular.otf" id="2_kpr1c"]
+[ext_resource type="Texture2D" uid="uid://b4j13qg6pcupi" path="res://Map/Lobby/map.png" id="2_opwhg"]
+[ext_resource type="Texture2D" uid="uid://bevwpxjpyigo" path="res://Map/intro/icon lobby/setting.ic.jpeg" id="3_jjvec"]
+[ext_resource type="Texture2D" uid="uid://e8u2l8l5dve2" path="res://Map/intro/icon lobby/logo tailer.png" id="4_hxamv"]
+[ext_resource type="Texture2D" uid="uid://8wrxvjbou4by" path="res://Map/intro/icon lobby/exit.ic.jpeg" id="4_urrkl"]
+[ext_resource type="SpriteFrames" uid="uid://n35cutkbpwen" path="res://PlayerFrames.tres" id="7_kio5a"]
+[ext_resource type="Texture2D" uid="uid://daap343611u27" path="res://Map/intro/icon lobby/sound.ic.jpeg" id="8_urrkl"]
+[ext_resource type="FontFile" uid="uid://b6xmdmueafklq" path="res://font/Symtext.ttf" id="9_1q3jt"]
+[ext_resource type="Texture2D" uid="uid://dtlhjqnk6e486" path="res://Map/intro/icon lobby/bahasa.ic.jpg" id="9_5i7o0"]
+[ext_resource type="Texture2D" uid="uid://gfutpoj3rpsk" path="res://Map/intro/icon lobby/beranda.ic.jpeg" id="10_mc3c4"]
+[ext_resource type="FontFile" uid="uid://dowt5x8vblr7y" path="res://font/ARCADECLASSIC.TTF" id="14_bbfmg"]
+[ext_resource type="Texture2D" uid="uid://bk55ha8milbe5" path="res://Character/Jajadian/Jajadian-1.png.png" id="15_ouqy5"]
+[ext_resource type="Texture2D" uid="uid://b5vgss8urqpov" path="res://Character/Ronipostor/New Piskel-2.png (2).png" id="16_0grbr"]
+[ext_resource type="Texture2D" uid="uid://c7vuid8ylmec4" path="res://Character/Dagon/Dagon/Jalan1.png" id="17_mxsb5"]
+[ext_resource type="Texture2D" uid="uid://bwu4krk6i5isr" path="res://Map/intro/icon lobby/resetkemajuan.png" id="17_opwhg"]
+[ext_resource type="FontFile" uid="uid://l7fnpwltumst" path="res://font/Gameplay.ttf" id="17_xg6pe"]
+[ext_resource type="Texture2D" uid="uid://dop0iylu85qdx" path="res://Map/intro/icon lobby/peti.png" id="20_7a4vh"]
+[ext_resource type="Texture2D" uid="uid://ws6wgpcewyec" path="res://Character/Robert/Jalan1.png" id="21_alpu8"]
+[ext_resource type="FontFile" uid="uid://cqq0f5j01djmu" path="res://font/polarized/polarized bd.otf" id="22_gnrs3"]
+[ext_resource type="Texture2D" uid="uid://b6f37qrx8xl3s" path="res://Character/Daki/Jalan1.png" id="22_hxamv"]
+[ext_resource type="AudioStream" uid="uid://y6r6buxoytr1" path="res://Sound/Sound Background/sound lobby/retro_game_background-5.wav" id="24_alpu8"]
+
+[sub_resource type="Animation" id="Animation_ebthy"]
+resource_name = "Idle_Lobby"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/AnimatedSprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 1.9666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.10498046, 0.09667969), Vector2(0.119, 0.11), Vector2(0.10498046, 0.09667969)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/LabelStatus:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.96666664, 1.9666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_kpr1c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/AnimatedSprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.10498046, 0.09667969)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/LabelStatus:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Marker2D/AnimatedSprite2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(573, 506.00003)]
+}
+
+[sub_resource type="Animation" id="Animation_0y700"]
+resource_name = "Teks_Berkedip"
+length = 1.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VBoxContainer/LabelStatus:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.76666665, 1.5333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_7a4vh"]
+resource_name = "walk"
+length = 1.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Marker2D/AnimatedSprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(573, 506.00003), Vector2(950, 506)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6juw2"]
+_data = {
+&"Idle_Lobby": SubResource("Animation_ebthy"),
+&"RESET": SubResource("Animation_kpr1c"),
+&"Teks_Berkedip": SubResource("Animation_0y700"),
+&"walk": SubResource("Animation_7a4vh")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jjvec"]
+content_margin_top = 60.0
+bg_color = Color(0.33101657, 0.3022964, 0.3805561, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.32941177, 0.3019608, 0.38039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1q3jt"]
+content_margin_top = 60.0
+bg_color = Color(0.32941177, 0.3019608, 0.38039216, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.32941177, 0.3019608, 0.38039216, 1)
+
+[sub_resource type="Animation" id="Animation_urrkl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ouqy5"]
+resource_name = "fade_to_black"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.43333334, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jjvec"]
+resource_name = "fade_to_settings"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.36666667, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5i7o0"]
+_data = {
+&"RESET": SubResource("Animation_urrkl"),
+&"fade_to_black": SubResource("Animation_ouqy5"),
+&"fade_to_settings": SubResource("Animation_jjvec")
+}
+
+[node name="Lobby" type="Control"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6juw2")
+
+[node name="TextureRect" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(576, 324)
+scale = Vector2(1.3090907, 1.62)
+texture = ExtResource("2_opwhg")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 39.999996
+offset_top = -31.0
+offset_right = 450.0
+offset_bottom = 119.0
+rotation = -0.012736917
+theme_override_constants/separation = 45
+
+[node name="BtnSettings" type="TextureButton" parent="HBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(59, 130)
+layout_mode = 2
+texture_normal = ExtResource("3_jjvec")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BtnStory" type="TextureButton" parent="HBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(59, 150)
+layout_mode = 2
+texture_normal = ExtResource("4_hxamv")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BtnKeluar" type="TextureButton" parent="HBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 2
+texture_normal = ExtResource("4_urrkl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 318.0
+offset_top = 120.0
+offset_right = 833.0
+offset_bottom = 194.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.9843137)
+theme_override_fonts/font = ExtResource("2_kpr1c")
+theme_override_font_sizes/font_size = 70
+text = "TRIALS ARENA"
+horizontal_alignment = 1
+
+[node name="Marker2D" type="Marker2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Marker2D"]
+texture_filter = 1
+position = Vector2(573, 506.00003)
+scale = Vector2(0.10498046, 0.09667969)
+sprite_frames = ExtResource("7_kio5a")
+animation = &"walk_Daki"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Marker2D"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_6juw2")
+}
+autoplay = "Idle_Lobby"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 397.0
+offset_top = 544.0
+offset_right = 758.0
+offset_bottom = 603.0
+
+[node name="LabelStatus" type="Button" parent="VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("14_bbfmg")
+theme_override_font_sizes/font_size = 46
+text = "KETUK UNTUK MAIN"
+
+[node name="PopupLayer" type="CanvasLayer" parent="."]
+
+[node name="SettingsMenu" type="PanelContainer" parent="PopupLayer"]
+visible = false
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jjvec")
+
+[node name="Label" type="Label" parent="PopupLayer/SettingsMenu"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.9843137)
+theme_override_fonts/font = ExtResource("2_kpr1c")
+theme_override_font_sizes/font_size = 60
+text = "TRIALS ARENA"
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="PopupLayer/SettingsMenu"]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BtnCloseSettings" type="TextureButton" parent="PopupLayer/SettingsMenu/Control"]
+texture_filter = 1
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 0
+offset_left = 33.0
+offset_top = -31.0
+offset_right = 88.0
+offset_bottom = 24.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture_normal = ExtResource("10_mc3c4")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Control2" type="Control" parent="PopupLayer/SettingsMenu"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PopupLayer/SettingsMenu/Control2"]
+texture_filter = 1
+layout_mode = 0
+offset_top = 48.0
+offset_right = 1144.0
+offset_bottom = 632.0
+theme_override_constants/separation = 75
+alignment = 1
+
+[node name="BtnSound" type="TextureButton" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("8_urrkl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="JudulSound" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnSound"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -25.0
+offset_top = -47.0
+offset_right = 25.0
+offset_bottom = -2.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("17_xg6pe")
+theme_override_font_sizes/font_size = 25
+text = "SOUND	"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SoundContent" type="VBoxContainer" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="HBoxM" type="HBoxContainer" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent"]
+layout_mode = 2
+theme_override_constants/separation = 200
+
+[node name="Label" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxM"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("9_1q3jt")
+theme_override_font_sizes/font_size = 24
+text = "SOUND BACKGROUND"
+
+[node name="Control" type="Control" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxM"]
+layout_mode = 2
+
+[node name="SliderMusic" type="HSlider" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxM/Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = -112.0
+offset_top = 8.0
+offset_right = 650.0
+offset_bottom = 29.0
+value = 100.0
+
+[node name="HBoxE" type="HBoxContainer" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent"]
+layout_mode = 2
+theme_override_constants/separation = 200
+
+[node name="Label" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxE"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("9_1q3jt")
+theme_override_font_sizes/font_size = 24
+text = "SOUND EFEK"
+
+[node name="Control" type="Control" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxE"]
+layout_mode = 2
+
+[node name="SliderSFX" type="HSlider" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxE/Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = -112.0
+offset_right = 650.0
+offset_bottom = 19.0
+value = 100.0
+
+[node name="BtnBahasa" type="TextureButton" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("9_5i7o0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="JudulBahasa" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnBahasa"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -44.0
+offset_top = -45.0
+offset_right = 46.0
+offset_bottom = 13.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("17_xg6pe")
+theme_override_font_sizes/font_size = 25
+text = "LANGUAGE"
+horizontal_alignment = 1
+
+[node name="BahasaContent" type="VBoxContainer" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BtnIndo" type="Button" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BahasaContent"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_1q3jt")
+text = "INDONESIA"
+
+[node name="BtnEnglish" type="Button" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BahasaContent"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_1q3jt")
+text = "ENGLISH"
+
+[node name="BtnReset" type="TextureButton" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("17_opwhg")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="JudulReset" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnReset"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 438.0
+offset_top = -46.0
+offset_right = -434.0
+offset_bottom = -1.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("17_xg6pe")
+theme_override_font_sizes/font_size = 25
+text = "RESET PROGRESS"
+horizontal_alignment = 1
+
+[node name="LabelNotifReset" type="Label" parent="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnReset"]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 362.0
+offset_top = 79.0
+offset_right = -349.0
+offset_bottom = 116.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.45000002, 0.75, 0, 1)
+theme_override_fonts/font = ExtResource("9_1q3jt")
+theme_override_font_sizes/font_size = 24
+text = "KEMAJUAN BERHASIL DI-RESET!"
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="PopupLayer"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SkinMenu" type="PanelContainer" parent="PopupLayer/Control"]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1112.0
+offset_bottom = 608.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1q3jt")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PopupLayer/Control/SkinMenu"]
+texture_filter = 1
+layout_mode = 2
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="Label" type="Label" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.9843137)
+theme_override_fonts/font = ExtResource("2_kpr1c")
+theme_override_font_sizes/font_size = 65
+text = "TRIALS ARENA"
+horizontal_alignment = 1
+
+[node name="Control2" type="Control" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="LabelJudulSkin" type="Label" parent="PopupLayer/Control/SkinMenu/VBoxContainer/Control2"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -102.0
+offset_top = -74.0
+offset_right = 116.0
+offset_bottom = -29.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("22_gnrs3")
+theme_override_font_sizes/font_size = 39
+text = "KOLEKSI SKIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SkinGrid" type="GridContainer" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 15
+columns = 6
+
+[node name="BtnRabbot" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+icon = ExtResource("2_0y700")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnBaron" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+icon = ExtResource("15_ouqy5")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnRonipostor" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.60933095, 0.60932976, 0.6093301, 1)
+theme_override_font_sizes/font_size = 50
+icon = ExtResource("16_0grbr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnDagon" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 50
+icon = ExtResource("17_mxsb5")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnRobert" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 50
+icon = ExtResource("21_alpu8")
+icon_alignment = 1
+expand_icon = true
+
+[node name="BtnDaki" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid"]
+texture_filter = 1
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 50
+icon = ExtResource("22_hxamv")
+icon_alignment = 1
+expand_icon = true
+
+[node name="LabelNamaSkin" type="Label" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("14_bbfmg")
+theme_override_font_sizes/font_size = 38
+text = "Pilih Karakter..."
+horizontal_alignment = 1
+
+[node name="BtnPakai" type="Button" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_hover_color = Color(1, 0.85, 0, 1)
+theme_override_colors/icon_hover_color = Color(1, 0.9666667, 0, 1)
+theme_override_fonts/font = ExtResource("14_bbfmg")
+theme_override_font_sizes/font_size = 35
+text = "PAKAI SKIN"
+
+[node name="Control" type="Control" parent="PopupLayer/Control/SkinMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="BtnCloseSkin" type="TextureButton" parent="PopupLayer/Control/SkinMenu/VBoxContainer/Control"]
+texture_filter = 1
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 0
+offset_left = 36.0
+offset_top = -615.0
+offset_right = 91.0
+offset_bottom = -560.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture_normal = ExtResource("10_mc3c4")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TransitionLayer" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="ColorRect" type="ColorRect" parent="TransitionLayer"]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TransitionLayer"]
+libraries = {
+&"": SubResource("AnimationLibrary_5i7o0")
+}
+
+[node name="BtnLemari" type="TextureButton" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 104.0
+offset_top = 407.99997
+offset_right = 3629.5342
+offset_bottom = 954.2523
+scale = Vector2(0.10494863, 0.36063924)
+texture_normal = ExtResource("20_7a4vh")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MusicBGM" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("24_alpu8")
+autoplay = true
+bus = &"Music"
+
+[connection signal="pressed" from="HBoxContainer/BtnSettings" to="." method="_on_btn_settings_pressed"]
+[connection signal="pressed" from="HBoxContainer/BtnStory" to="." method="_on_btn_story_pressed"]
+[connection signal="pressed" from="HBoxContainer/BtnKeluar" to="." method="_on_btn_keluar_pressed"]
+[connection signal="pressed" from="VBoxContainer/LabelStatus" to="." method="_on_btn_start_pressed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control/BtnCloseSettings" to="." method="_on_btn_close_settings_pressed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnSound" to="." method="_on_btn_sound_pressed"]
+[connection signal="value_changed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxM/Control/SliderMusic" to="." method="_on_slider_music_value_changed"]
+[connection signal="value_changed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/SoundContent/HBoxE/Control/SliderSFX" to="." method="_on_slider_sfx_value_changed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnBahasa" to="." method="_on_btn_bahasa_pressed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/BahasaContent/BtnIndo" to="." method="_on_btn_indo_pressed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/BahasaContent/BtnEnglish" to="." method="_on_btn_english_pressed"]
+[connection signal="pressed" from="PopupLayer/SettingsMenu/Control2/VBoxContainer/BtnReset" to="." method="_on_btn_reset_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnRabbot" to="." method="_on_btn_rabbot_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnBaron" to="." method="_on_btn_baron_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnRonipostor" to="." method="_on_btn_ronipostor_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnDagon" to="." method="_on_btn_dagon_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnRobert" to="." method="_on_btn_robert_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/SkinGrid/BtnDaki" to="." method="_on_btn_daki_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/BtnPakai" to="." method="_on_btn_pakai_pressed"]
+[connection signal="pressed" from="PopupLayer/Control/SkinMenu/VBoxContainer/Control/BtnCloseSkin" to="." method="_on_btn_close_skin_pressed"]
+[connection signal="pressed" from="BtnLemari" to="." method="_on_btn_lemari_pressed"]

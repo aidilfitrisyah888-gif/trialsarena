@@ -1,0 +1,18 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bp2n0ukvuv1ma"
+valid=false
+
+[deps]
+
+source_file="res://Sound/Sound effect/Cucuk/Very Sharp Blade Sound Effects for Swords and Knives - floraphonic.com.mp3"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

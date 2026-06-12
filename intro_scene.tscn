@@ -1,0 +1,212 @@
+[gd_scene load_steps=12 format=3 uid="uid://yoysggyv5y7d"]
+
+[ext_resource type="Texture2D" uid="uid://yhn2ixnvcvm1" path="res://Map/map1/map1 New Piskel-1.png(1).png" id="1_b1u3c"]
+[ext_resource type="Script" uid="uid://bvmgju74lfvjj" path="res://intro_scene.gd" id="1_h7lmj"]
+[ext_resource type="Texture2D" uid="uid://bdmws1t1jpomv" path="res://Character/Pei/Character utama (1).png" id="2_h7lmj"]
+[ext_resource type="Texture2D" uid="uid://bnbtj7veon462" path="res://Character/Pei/Character utama (2).png" id="3_w2ebg"]
+[ext_resource type="Texture2D" uid="uid://basi6r74wirm1" path="res://Character/Pei/Character utama (3).png" id="4_gh4j0"]
+[ext_resource type="Texture2D" uid="uid://1vbwdjulct2w" path="res://Character/Pei/Character utama (4).png" id="5_yt6eu"]
+[ext_resource type="FontFile" uid="uid://b6xmdmueafklq" path="res://font/Symtext.ttf" id="7_w2ebg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fe62a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_h7lmj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w2ebg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gh4j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yt6eu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="Animation" id="Animation_nqpyw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(53, 499)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D/Label:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-241.50945, 274.00333)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimatedSprite2D/Label:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/ColorRect:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ph50s"]
+resource_name = "intro_jalan"
+length = 7.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5.9666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(56.000004, 502), Vector2(1020, 502)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D/Label:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5.9666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-358.66855, 273.16782), Vector2(-358.66855, 273.16782)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimatedSprite2D/Label:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.53333336, 1, 1.5, 1.9666667, 2.4666667, 2.9666667, 3.4666667, 3.9666667, 4.4666667, 5, 5.5, 5.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/ColorRect:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335, 5.3333335, 5.9666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(6.9666667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"ganti_ke_lobby"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cehh3"]
+_data = {
+&"RESET": SubResource("Animation_nqpyw"),
+&"intro_jalan": SubResource("Animation_ph50s")
+}
+
+[node name="IntroScene" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_h7lmj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(571.75, 332.75)
+scale = Vector2(14.443751, 20.65)
+texture = ExtResource("1_b1u3c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(53, 499)
+scale = Vector2(0.10351562, 0.14233398)
+sprite_frames = SubResource("SpriteFrames_fe62a")
+autoplay = "default"
+frame_progress = 0.035042685
+
+[node name="Label" type="Label" parent="AnimatedSprite2D"]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+anchors_preset = -1
+anchor_left = -0.19150719
+anchor_top = -0.0013656914
+anchor_right = -0.12412432
+anchor_bottom = -0.0013656914
+offset_left = -45.406082
+offset_top = 275.4018
+offset_right = 694.5939
+offset_bottom = 478.4018
+rotation = 0.0071311295
+theme_override_fonts/font = ExtResource("7_w2ebg")
+theme_override_font_sizes/font_size = 138
+text = "LOADING...."
+metadata/_edit_use_anchors_ = true
+
+[node name="Camera2D" type="Camera2D" parent="AnimatedSprite2D"]
+texture_filter = 1
+zoom = Vector2(3, 3)
+limit_left = -3
+limit_right = 1149
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_cehh3")
+}
+autoplay = "intro_jalan"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
